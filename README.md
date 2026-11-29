@@ -11,3 +11,5 @@
 - [Virtual Environment](./python/virtual_env/venv.md)
 
 - [Quick Roadmap](./python/roadmap/index.md)
+
+- [Python Libraries](./python/libs/index.md)
